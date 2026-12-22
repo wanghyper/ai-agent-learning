@@ -55,11 +55,15 @@ async function chat(userInput: string) {
 
 const rl = readline.createInterface({ input: stdin, output: stdout });
 console.log(`模型: ${model}（输入 exit 退出）`);
-while (true) {
-  const input = (await rl.question('\n你> ')).trim();
-  if (!input) continue;
+stdout.write('\n你> ');
+// 异步迭代器会缓冲行数据，管道输入（EOF）时也能优雅退出
+for await (const line of rl) {
+  const input = line.trim();
   if (input === 'exit') break;
-  stdout.write('AI> ');
-  await chat(input);
+  if (input) {
+    stdout.write('AI> ');
+    await chat(input);
+  }
+  stdout.write('\n你> ');
 }
 rl.close();
