@@ -1,0 +1,26 @@
+# AI Agent 30 天学习项目
+
+主语言 TypeScript，模型服务走通义 DashScope（OpenAI 兼容协议）。
+
+## 运行
+
+```bash
+cp .env.example .env   # 填入 DASHSCOPE_API_KEY
+npm run d01            # D1 流式多轮对话
+```
+
+## 项目主线
+
+- P1（第 1 周）：裸写 tool-calling CLI Agent，无框架
+- P2（第 2 周）：交易域文档 RAG 问答
+- P3（第 3 周）：LangGraph 审批流 Agent + 自建 MCP server
+- P4（第 4 周）：evals + tracing + 部署 + 作品集
+
+## 进度
+
+- [x] D1 LLM API 基础：messages 结构 / streaming / temperature / token 用量 → `src/d01-stream-chat.ts`
+- [ ] D2 Tool calling 协议：function schema、tool result 回填
+- [ ] D3 ReAct 与 Agent loop：手写 while 循环（P1 核心）
+- [ ] D4 Structured output + 工具报错重试
+- [ ] D5 Context Engineering：历史截断/摘要
+- [ ] D6-7 P1 收尾 + HF Agents Course 理论
