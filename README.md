@@ -6,7 +6,15 @@
 
 ```bash
 cp .env.example .env   # 填入 DASHSCOPE_API_KEY
-npm run d01            # D1 流式多轮对话
+npm run d01            # D1 流式多轮对话（TypeScript）
+npm run d01:py         # D1 同上（Python 版，带学习注释）
+```
+
+Python 环境初始化（仅首次）：
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
 ```
 
 ## 项目主线
