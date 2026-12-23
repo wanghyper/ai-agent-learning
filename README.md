@@ -11,6 +11,7 @@ npm run d01:py         # D1 同上（Python 版，带学习注释）
 npm run d02            # D2 tool calling 完整回路（Python，带协议日志）
 npm run d03            # D3 ReAct Agent loop（Python，带 Step 级轨迹）
 npm run d04            # D4 结构化输出 + 工具报错重试（Python，非交互 demo）
+npm run d05            # D5 上下文工程：截断 vs 摘要压缩对照实验（Python）
 ```
 
 Python 环境初始化（仅首次）：
@@ -33,5 +34,5 @@ python3 -m venv .venv
 - [x] D2 Tool calling 协议：function schema、tool result 回填 → `src/d02_tool_calling.py`
 - [x] D3 ReAct 与 Agent loop：手写 while 循环（P1 核心）→ `src/d03_react_agent.py`
 - [x] D4 Structured output + 工具报错重试 → `src/d04_structured_output.py`
-- [ ] D5 Context Engineering：历史截断/摘要
+- [x] D5 Context Engineering：历史截断/摘要 → `src/d05_context_engineering.py`
 - [ ] D6-7 P1 收尾 + HF Agents Course 理论

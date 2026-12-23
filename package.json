@@ -10,7 +10,8 @@
     "d01:py": ".venv/bin/python src/d01_stream_chat.py",
     "d02": ".venv/bin/python src/d02_tool_calling.py",
     "d03": ".venv/bin/python src/d03_react_agent.py",
-    "d04": ".venv/bin/python src/d04_structured_output.py"
+    "d04": ".venv/bin/python src/d04_structured_output.py",
+    "d05": ".venv/bin/python src/d05_context_engineering.py"
   },
   "keywords": [],
   "author": "",
