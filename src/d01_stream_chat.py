@@ -22,9 +22,13 @@ if not api_key:
 # OpenAI SDK 可以指向任何"OpenAI 兼容"服务：
 # 百炼/DashScope 实现了同样的 HTTP 协议，所以只需换 base_url，SDK 照用。
 # 这就是"OpenAI 兼容协议"成为行业事实标准的原因。
+# base_url 可用 DASHSCOPE_BASE_URL 覆盖：百炼现在推荐"业务空间专属域名"
+# （ws-xxx.cn-beijing.maas.aliyuncs.com），老 dashscope 域名仍兼容。
 client = OpenAI(
     api_key=api_key,
-    base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
+    base_url=os.environ.get(
+        "DASHSCOPE_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    ),
 )
 model = os.environ.get("MODEL", "qwen-plus")
 

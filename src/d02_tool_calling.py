@@ -28,7 +28,9 @@ if not api_key:
 
 client = OpenAI(
     api_key=api_key,
-    base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
+    base_url=os.environ.get(
+        "DASHSCOPE_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    ),
 )
 model = os.environ.get("MODEL", "qwen-plus")
 

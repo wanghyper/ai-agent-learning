@@ -9,7 +9,7 @@ if (!process.env.DASHSCOPE_API_KEY) {
 
 const client = new OpenAI({
   apiKey: process.env.DASHSCOPE_API_KEY,
-  baseURL: 'https://dashscope.aliyuncs.com/compatible-mode/v1',
+  baseURL: process.env.DASHSCOPE_BASE_URL ?? 'https://dashscope.aliyuncs.com/compatible-mode/v1',
 });
 const model = process.env.MODEL ?? 'qwen-plus';
 
