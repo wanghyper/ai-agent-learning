@@ -7,7 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "d01": "tsx --env-file-if-exists=.env src/d01-stream-chat.ts",
     "typecheck": "tsc --noEmit",
-    "d01:py": ".venv/bin/python src/d01_stream_chat.py"
+    "d01:py": ".venv/bin/python src/d01_stream_chat.py",
+    "d02": ".venv/bin/python src/d02_tool_calling.py"
   },
   "keywords": [],
   "author": "",
