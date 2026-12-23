@@ -30,7 +30,7 @@ client = OpenAI(
         "DASHSCOPE_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1"
     ),
 )
-model = os.environ.get("MODEL", "qwen-plus")
+model = os.environ.get("MODEL", "qwen4-max")
 
 # messages 是整个对话的唯一事实来源（single source of truth）。
 # 每条消息有 role：

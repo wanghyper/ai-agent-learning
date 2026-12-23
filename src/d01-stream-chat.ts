@@ -11,7 +11,7 @@ const client = new OpenAI({
   apiKey: process.env.DASHSCOPE_API_KEY,
   baseURL: process.env.DASHSCOPE_BASE_URL ?? 'https://dashscope.aliyuncs.com/compatible-mode/v1',
 });
-const model = process.env.MODEL ?? 'qwen-plus';
+const model = process.env.MODEL ?? 'qwen4-max';
 
 type Message = OpenAI.Chat.Completions.ChatCompletionMessageParam;
 

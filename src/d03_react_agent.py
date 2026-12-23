@@ -47,7 +47,7 @@ client = OpenAI(
         "DASHSCOPE_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1"
     ),
 )
-model = os.environ.get("MODEL", "qwen-plus")
+model = os.environ.get("MODEL", "qwen4-max")
 
 MAX_STEPS = 8  # 文章强调的 stopping condition：自主性必须有上限
 

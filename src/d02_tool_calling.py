@@ -32,7 +32,7 @@ client = OpenAI(
         "DASHSCOPE_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1"
     ),
 )
-model = os.environ.get("MODEL", "qwen-plus")
+model = os.environ.get("MODEL", "qwen4-max")
 
 
 # ---------------------------------------------------------------------------
