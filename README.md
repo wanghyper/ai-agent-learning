@@ -12,6 +12,7 @@ npm run d02            # D2 tool calling 完整回路（Python，带协议日志
 npm run d03            # D3 ReAct Agent loop（Python，带 Step 级轨迹）
 npm run d04            # D4 结构化输出 + 工具报错重试（Python，非交互 demo）
 npm run d05            # D5 上下文工程：截断 vs 摘要压缩对照实验（Python）
+npm run p1             # P1 交付物：模块化 CLI Agent（D1-D5 能力集成）
 ```
 
 Python 环境初始化（仅首次）：
@@ -35,4 +36,4 @@ python3 -m venv .venv
 - [x] D3 ReAct 与 Agent loop：手写 while 循环（P1 核心）→ `src/d03_react_agent.py`
 - [x] D4 Structured output + 工具报错重试 → `src/d04_structured_output.py`
 - [x] D5 Context Engineering：历史截断/摘要 → `src/d05_context_engineering.py`
-- [ ] D6-7 P1 收尾 + HF Agents Course 理论
+- [x] D6-7 P1 收尾 + HF Agents Course 理论 → `src/p1_agent/`（config/tools/context/agent/main 五模块）

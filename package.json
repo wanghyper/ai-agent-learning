@@ -11,7 +11,8 @@
     "d02": ".venv/bin/python src/d02_tool_calling.py",
     "d03": ".venv/bin/python src/d03_react_agent.py",
     "d04": ".venv/bin/python src/d04_structured_output.py",
-    "d05": ".venv/bin/python src/d05_context_engineering.py"
+    "d05": ".venv/bin/python src/d05_context_engineering.py",
+    "p1": ".venv/bin/python -m src.p1_agent"
   },
   "keywords": [],
   "author": "",
