@@ -1,6 +1,6 @@
 # AI Agent 30 天学习项目
 
-主语言 TypeScript，模型服务走通义 DashScope（OpenAI 兼容协议）。
+主语言 Python，模型服务走通义 DashScope（OpenAI 兼容协议）。
 
 对外作品集介绍见 [PORTFOLIO.md](PORTFOLIO.md)，30 天复盘见 [SUMMARY.md](SUMMARY.md)。
 
@@ -8,8 +8,7 @@
 
 ```bash
 cp .env.example .env   # 填入 DASHSCOPE_API_KEY
-npm run d01            # D1 流式多轮对话（TypeScript）
-npm run d01:py         # D1 同上（Python 版，带学习注释）
+npm run d01            # D1 流式多轮对话（Python，带学习注释）
 npm run d02            # D2 tool calling 完整回路（Python，带协议日志）
 npm run d03            # D3 ReAct Agent loop（Python，带 Step 级轨迹）
 npm run d04            # D4 结构化输出 + 工具报错重试（Python，非交互 demo）
@@ -55,7 +54,7 @@ python3 -m venv .venv
 
 ## 进度
 
-- [x] D1 LLM API 基础：messages 结构 / streaming / temperature / token 用量 → `src/d01-stream-chat.ts`、`src/d01_stream_chat.py`
+- [x] D1 LLM API 基础：messages 结构 / streaming / temperature / token 用量 → `src/d01_stream_chat.py`
 - [x] D2 Tool calling 协议：function schema、tool result 回填 → `src/d02_tool_calling.py`
 - [x] D3 ReAct 与 Agent loop：手写 while 循环（P1 核心）→ `src/d03_react_agent.py`
 - [x] D4 Structured output + 工具报错重试 → `src/d04_structured_output.py`

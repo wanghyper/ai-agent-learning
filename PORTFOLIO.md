@@ -32,7 +32,7 @@ npm run p3                  # 审批流 Agent（退款需 y/n 审批）
 npm run d26                 # 流式 Web UI：http://localhost:8001
 ```
 
-Python ≥ 3.12；TypeScript 版 D1 另需 `npm install`。
+Python ≥ 3.12。
 
 ## 结构
 
