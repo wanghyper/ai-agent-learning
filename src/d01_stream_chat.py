@@ -1,4 +1,4 @@
-# D1 流式多轮对话（Python 版）—— 与 d01-stream-chat.ts 逻辑完全对照
+# D1 流式多轮对话（Python 版）
 # 运行：.venv/bin/python src/d01_stream_chat.py
 #
 # 核心认知：LLM API 是"无状态"的。
